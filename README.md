@@ -4,6 +4,8 @@
 
 [Ouvrir Le Plat Béjaïa](https://bouguerrayanis22-glitch.github.io/le-plat-bejaia/)
 
+[Consulter le rapport du projet (PDF)](./rapport.pdf)
+
 ## Exécution locale
 
 ```powershell
