@@ -4,7 +4,7 @@
 
 [Ouvrir Le Plat Béjaïa](https://bouguerrayanis22-glitch.github.io/le-plat-bejaia/)
 
-[Consulter le rapport du projet (PDF)](./rapport.pdf)
+[Consulter le rapport du projet (PDF)](https://bouguerrayanis22-glitch.github.io/le-plat-bejaia/rapport.pdf)
 
 ## Exécution locale
 
